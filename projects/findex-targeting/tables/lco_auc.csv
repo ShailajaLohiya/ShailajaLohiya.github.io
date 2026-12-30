@@ -1,0 +1,5 @@
+"model","auc"
+"Random forest, within-country (main)",0.8256
+"Random forest, out-of-country",0.795
+"Logistic regression, out-of-country",0.7933
+"Random forest, out-of-country (all 91,901 respondents)",0.7936

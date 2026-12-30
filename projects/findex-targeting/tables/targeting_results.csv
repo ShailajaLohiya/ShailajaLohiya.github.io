@@ -1,0 +1,7 @@
+"rule","share_targeted","reached_rule","reached_random_forest","reached_logit","gain_rf_points","already_banked_rule","already_banked_rf"
+"Women",0.551,0.609,0.789,0.779,18.012,0.598,0.478
+"Poorest 40%",0.34,0.44,0.57,0.562,13.058,0.529,0.389
+"Rural adults",0.619,0.671,0.826,0.82,15.49,0.605,0.513
+"Young adults 15-24",0.221,0.29,0.419,0.41,12.864,0.521,0.309
+"Poor women",0.204,0.276,0.379,0.375,10.312,0.505,0.321
+"Poor rural adults",0.24,0.323,0.437,0.426,11.327,0.508,0.336

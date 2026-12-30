@@ -1,0 +1,5 @@
+"sample","model","n","unbanked_share","auc_rf","auc_logit"
+"All 140 economies","Basic RF (10 variables)",28816,0.262,0.842,0.8332
+"90 full-questionnaire","Basic RF (10 variables)",18377,0.365,0.7868,0.7745
+"50 short-questionnaire","Basic RF (10 variables)",10439,0.082,0.8376,0.8192
+"90 full-questionnaire","Main RF (23 variables)",18377,0.365,0.8256,NA

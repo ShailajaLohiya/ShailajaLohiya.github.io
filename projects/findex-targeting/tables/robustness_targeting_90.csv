@@ -1,0 +1,7 @@
+"rule","share_targeted","reached_rule","reached_main_rf","reached_basic_rf","reached_basic_logit"
+"Women",0.551,0.609,0.789,0.755,0.749
+"Poorest 40%",0.34,0.44,0.57,0.535,0.532
+"Rural adults",0.619,0.671,0.826,0.797,0.789
+"Young adults 15-24",0.221,0.29,0.419,0.396,0.389
+"Poor women",0.204,0.276,0.379,0.356,0.353
+"Poor rural adults",0.24,0.323,0.437,0.406,0.401

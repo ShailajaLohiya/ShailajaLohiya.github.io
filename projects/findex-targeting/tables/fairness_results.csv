@@ -1,0 +1,13 @@
+"rule","selection","women_share","rural_share","poor_share","unbanked_women_reached"
+"Women","Rule",1,0.62,0.37,1
+"Women","Random forest (same size)",0.628,0.673,0.449,0.84
+"Poorest 40%","Rule",0.599,0.704,1,0.454
+"Poorest 40%","Random forest (same size)",0.662,0.698,0.514,0.628
+"Rural adults","Rule",0.553,1,0.387,0.661
+"Rural adults","Random forest (same size)",0.606,0.701,0.424,0.866
+"Young adults 15-24","Rule",0.562,0.609,0.341,0.277
+"Young adults 15-24","Random forest (same size)",0.672,0.717,0.53,0.462
+"Poor women","Rule",1,0.707,1,0.454
+"Poor women","Random forest (same size)",0.697,0.715,0.559,0.435
+"Poor rural adults","Rule",0.601,1,1,0.331
+"Poor rural adults","Random forest (same size)",0.675,0.747,0.548,0.485

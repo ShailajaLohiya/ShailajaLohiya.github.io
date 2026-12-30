@@ -1,0 +1,5 @@
+"model","auc","cutoff","accuracy","recall","specificity","precision","balanced_accuracy"
+"Logistic regression",0.814,0.37,0.7339,0.7414,0.7295,0.6114,0.7355
+"Penalised logit (Elastic Net)",0.814,0.36,0.7325,0.755,0.7197,0.6072,0.7373
+"Decision tree",0.7833,0.37,0.7365,0.6339,0.7953,0.64,0.7146
+"Random forest",0.8256,0.37,0.7376,0.7565,0.7267,0.6137,0.7416
